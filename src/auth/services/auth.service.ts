@@ -2,7 +2,7 @@ import { HttpException, HttpStatus, Injectable } from '@nestjs/common';
 import { TrancistaService } from '../../trancista/services/trancista.service';
 import { JwtService } from '@nestjs/jwt';
 import { Bcrypt } from '../bcrypt/bcrypt';
-import { UsuarioLogin } from '../entities/trancistaLogin.entity';
+import { UsuarioLogin } from '../entities/usuarioLogin.entity';
 
 @Injectable()
 export class AuthService {
